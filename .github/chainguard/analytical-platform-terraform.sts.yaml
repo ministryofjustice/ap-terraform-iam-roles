@@ -1,0 +1,6 @@
+issuer: https://token.actions.githubusercontent.com
+subject_pattern: repo:ministryofjustice/analytical-platform:(pull_request|ref:refs/heads/main)
+claim_pattern:
+  job_workflow_ref: ministryofjustice/analytical-platform/\.github/workflows/reusable-workflow-terraform\.yml@.*
+permissions:
+  contents: read
